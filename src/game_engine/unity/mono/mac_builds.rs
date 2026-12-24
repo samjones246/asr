@@ -136,6 +136,18 @@ pub(super) const BUILDS: &[Build] = &[
         unity: (6000, 5, 10, 54518),
         profile: UNITY_6000_5,
     },
+    // 2019.4.35.0, x86_64
+    Build {
+        uuid: id("416A2DE4-D4DB-311D-9CBB-DC6F956E97AB"),
+        unity: (2019, 4, 35, 0),
+        profile: Profile {
+            image: ImageOffsets {
+                assembly_name: None,
+                class_cache: 0x4C0,
+            },
+            ..UNITY_6000_5
+        },
+    },
 ];
 
 #[cfg(all(test, not(target_family = "wasm")))]
